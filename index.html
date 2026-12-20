@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adrian Cubas · ESP32 projects you can build</title>
+<meta name="description" content="My open ESP32 and 3D printing projects: an internet radio, a self-tuning amplifier, a YouTube counter and a world TV for tablets. With manuals, files and videos.">
+<link rel="canonical" href="https://adriancubasalvarez.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Adrian Cubas · ESP32 projects you can build">
+<meta property="og:description" content="An internet radio, a self-tuning amplifier, a YouTube counter and a world TV for tablets. With manuals, files and videos.">
+<meta property="og:url" content="https://adriancubasalvarez.github.io/">
+<meta property="og:image" content="https://adriancubasalvarez.github.io/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f2d400'/%3E%3Crect x='4' y='8' width='14' height='16' rx='2' fill='%230b1d33'/%3E%3Cg fill='%230b1d33'%3E%3Ccircle cx='23' cy='12' r='1.6'/%3E%3Ccircle cx='27' cy='12' r='1.6'/%3E%3Ccircle cx='23' cy='16' r='1.6'/%3E%3Ccircle cx='27' cy='16' r='1.6'/%3E%3Ccircle cx='23' cy='20' r='1.6'/%3E%3Ccircle cx='27' cy='20' r='1.6'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Language: the saved one; otherwise Spanish only if it is the browser's main language
+  (function () {
+    var l = null;
+    try { l = localStorage.getItem('adrian-lang'); } catch (e) {}
+    if (l !== 'en' && l !== 'es') l = (navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+    document.documentElement.lang = l;
+  })();
+</script>
+</head>
+<body>
+<header class="top">
+  <a class="name" href="/">Adrian Cubas</a>
+  <div class="langs" role="group" aria-label="Language / Idioma">
+    <button type="button" data-lang="en">English</button>
+    <button type="button" data-lang="es">Español</button>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h1><span lang="en">I build things with ESP32 and a 3D printer. You can build them too.</span><span lang="es">Hago aparatos con ESP32 e impresora 3D. Tú también puedes hacerlos.</span></h1>
+    <p><span lang="en">Each project has its own guide and files to download. I show how they work on <a href="https://www.youtube.com/@Adriancubas1980">my YouTube channel</a>.</span><span lang="es">Cada proyecto tiene su guía y sus archivos para descargar. En <a href="https://www.youtube.com/@Adriancubas1980">mi canal de YouTube</a> enseño cómo funcionan.</span></p>
+  </section>
+
+  <section class="projects">
+    <article class="lead">
+      <img src="img/radio-mundial.jpg" width="1200" height="702" alt="Radio Mundial: a small yellow 3D-printed radio with a world map on its touch screen">
+      <div>
+        <h2>Radio Mundial</h2>
+        <p><span lang="en">An internet radio with a touch world map. Tap a region, pick a country and a station, and it plays: about 3,700 stations from 207 countries. It runs on a ready-made Freenove ESP32-S3 board.</span><span lang="es">Una radio por Internet con mapamundi táctil. Tocas una región, eliges país y emisora, y suena: unas 3.700 emisoras de 207 países. Funciona en una placa Freenove ESP32-S3 ya montada.</span></p>
+        <p class="links">
+          <a class="main" lang="en" href="/radio-mundial/manual/">Build it</a><a class="main" lang="es" href="/radio-mundial/manual/es/">Cómo se hace</a>
+          <a lang="en" href="/radio-mundial/install/">Install</a><a lang="es" href="/radio-mundial/instalar/">Instalar</a>
+          <a href="https://youtu.be/h7qwVlGDZos"><span lang="en">Video</span><span lang="es">Vídeo</span></a>
+          <a href="https://github.com/adriancubasalvarez/radio-mundial">GitHub</a>
+        </p>
+      </div>
+    </article>
+
+    <article>
+      <img src="img/tuneamp32.jpg" width="1200" height="750" loading="lazy" alt="TuneAmp32: a yellow amplifier box in front of two round white speakers">
+      <div>
+        <h2>TuneAmp32</h2>
+        <p><span lang="en">An ESP32 Bluetooth amplifier that tunes itself to your speakers. Measure with a microphone, let it work out the correction and check the result, all from the browser.</span><span lang="es">Un amplificador Bluetooth con ESP32 que se afina a tus altavoces. Mides con un micrófono, calcula la corrección y compruebas el resultado, todo desde el navegador.</span></p>
+        <p class="links">
+          <a class="main" href="/tuneamp32/"><span lang="en">Open the site</span><span lang="es">Abrir la web</span></a>
+          <a href="/tuneamp32/manual/">Manual</a>
+          <a lang="en" href="https://youtu.be/1ByXMrKpVJ8">Video</a><a lang="es" href="https://youtu.be/M3rDfXBElgg">Vídeo</a>
+          <a href="https://github.com/adriancubasalvarez/tuneamp32">GitHub</a>
+        </p>
+      </div>
+    </article>
+
+    <article>
+      <img class="screens" src="img/youtube-counter.png" width="1404" height="1070" loading="lazy" alt="Four screens of the YouTube counter: setup, subscribers, total views and latest video">
+      <div>
+        <h2><span lang="en">YouTube Counter</span><span lang="es">Contador YouTube</span></h2>
+        <p><span lang="en">A desk gadget with your channel's subscribers, views and latest video. Choose a colour touch screen, a small OLED or an e-ink panel.</span><span lang="es">Un aparato de escritorio con los suscriptores, las vistas y el último vídeo de tu canal. Elige pantalla táctil en color, una OLED pequeña o un panel de tinta electrónica.</span></p>
+        <p class="links">
+          <a class="main" href="https://github.com/adriancubasalvarez/contador-youtube/releases/latest"><span lang="en">Download</span><span lang="es">Descargar</span></a>
+          <a lang="en" href="https://github.com/adriancubasalvarez/contador-youtube/blob/main/docs/manual-youtube-counter.pdf">Manual (PDF)</a><a lang="es" href="https://github.com/adriancubasalvarez/contador-youtube/blob/main/docs/manual-contador-youtube.pdf">Manual (PDF)</a>
+          <a href="https://github.com/adriancubasalvarez/contador-youtube">GitHub</a>
+        </p>
+      </div>
+    </article>
+
+    <article>
+      <img src="img/tv-mundial.jpg" width="1200" height="750" loading="lazy" alt="TV Mundial Tablet: a globe with France selected and its list of channels">
+      <div>
+        <h2>TV Mundial Tablet</h2>
+        <p><span lang="en">TV from all over the world on a globe, for Android tablets. Free, with no accounts and no ads. There is also a retro TV case to print.</span><span lang="es">La televisión de todo el mundo en un globo, para tablets Android. Gratis, sin cuentas y sin anuncios. También hay una carcasa de tele retro para imprimir.</span></p>
+        <p class="links">
+          <a class="main" href="/tv-mundial-tablet/"><span lang="en">Get the app</span><span lang="es">Conseguir la app</span></a>
+          <a href="https://makerworld.com/en/models/3765124"><span lang="en">3D case</span><span lang="es">Carcasa 3D</span></a>
+          <a href="https://www.instructables.com/TV-Mundial-a-Retro-World-TV-From-an-Amazon-Tablet-">Instructables</a>
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section class="more">
+    <div>
+      <h2><span lang="en">More of my work</span><span lang="es">Más cosas mías</span></h2>
+      <ul>
+        <li><a href="https://www.youtube.com/@Adriancubas1980">YouTube</a> <span lang="en">videos of my projects</span><span lang="es">los vídeos de mis proyectos</span></li>
+        <li><a href="https://www.instructables.com/member/adriancubas/">Instructables</a> <span lang="en">step-by-step guides</span><span lang="es">guías paso a paso</span></li>
+        <li><a href="https://www.printables.com/@adriancubas_274739/models">Printables</a> <span lang="en">3D models</span><span lang="es">modelos 3D</span></li>
+        <li><a href="https://makerworld.com/en/@adriancubas">MakerWorld</a> <span lang="en">3D models with Bambu print profiles</span><span lang="es">modelos 3D con perfiles de Bambu</span></li>
+        <li><a href="https://www.thingiverse.com/adriancubasalvarez/designs">Thingiverse</a> <span lang="en">3D models</span><span lang="es">modelos 3D</span></li>
+        <li><a href="https://www.hackster.io/adriancubas">Hackster</a> <span lang="en">electronics projects</span><span lang="es">proyectos de electrónica</span></li>
+        <li><a href="https://hackaday.io/adriancubas">Hackaday.io</a> <span lang="en">my wind turbine and other projects</span><span lang="es">mi turbina eólica y otros proyectos</span></li>
+        <li><a href="https://github.com/adriancubasalvarez">GitHub</a> <span lang="en">code and files</span><span lang="es">código y archivos</span></li>
+      </ul>
+    </div>
+    <div class="coffee">
+      <h2><span lang="en">Did one of them help you?</span><span lang="es">¿Te ha servido alguno?</span></h2>
+      <p><span lang="en">You can buy me a coffee. It goes into parts for the next one.</span><span lang="es">Puedes invitarme a un café. Va para las piezas del siguiente.</span></p>
+      <p><a class="button" href="https://buymeacoffee.com/adriancubas"><span lang="en">Buy me a coffee</span><span lang="es">Invítame a un café</span></a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><span lang="en">As an Amazon Associate I earn from qualifying purchases. Some project pages include affiliate links to the parts I used.</span><span lang="es">Como afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. Algunas páginas de proyectos incluyen enlaces de afiliado a las piezas que usé.</span></p>
+  <p>© 2026 Adrian Cubas</p>
+</footer>
+
+<script>
+  (function () {
+    var bs = document.querySelectorAll('[data-lang]');
+    function set(l, save) {
+      document.documentElement.lang = l;
+      document.title = l === 'es' ? 'Adrian Cubas · Proyectos con ESP32 que puedes hacer' : 'Adrian Cubas · ESP32 projects you can build';
+      bs.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === l); });
+      if (save) { try { localStorage.setItem('adrian-lang', l); } catch (e) {} }
+    }
+    bs.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.lang, true); }); });
+    set(document.documentElement.lang, false);
+  })();
+</script>
+</body>
+</html>
